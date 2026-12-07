@@ -1,0 +1,148 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    maven { url 'https://jitpack.io' }
+    maven { url = 'https://maven.maxhenkel.de/repository/public' }
+}
+
+loom {
+    accessWidenerPath = file("src/main/resources/accesswidener")
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    include(modImplementation('io.netty:netty-handler-proxy:4.1.82.Final'))
+    include(modImplementation('io.netty:netty-codec-socks:4.1.82.Final'))
+    include(implementation('javazoom:jlayer:1.0.1'))
+    compileOnly 'org.projectlombok:lombok:1.18.36'
+    annotationProcessor 'org.projectlombok:lombok:1.18.36'
+    modCompileOnly "de.maxhenkel.voicechat:voicechat-api:2.6.0"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+processResources {
+    inputs.property "version", project.version
+    filesMatching("fabric.mod.json") {
+        expand "version": inputs.properties.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+    archiveFileName = "AmberWareB3.jar"
+    inputs.property "archivesName", project.base.archivesName
+    from("LICENSE") {
+        rename { "${it}_${inputs.properties.archivesName}"}
+    }
+}
+
+remapJar {
+    archiveFileName = "AmberWareB3.jar"
+}
+
+publishing {
+    publications {
+        create("mavenJava", MavenPublication) {
+            artifactId = project.archives_base_name
+            from components.java
+        }
+    }
+    repositories {
+    }
+}
+
+tasks.register('extractGifs') {
+    doLast {
+        def processGifToPngs = { File gifFile, File targetDir, String filenamePattern ->
+            if (!gifFile.exists()) {
+                println "GIF file not found: ${gifFile}"
+                return 0
+            }
+            targetDir.mkdirs()
+            targetDir.listFiles().each { if (it.name.endsWith(".png")) it.delete() }
+            
+            def stream = javax.imageio.ImageIO.createImageInputStream(gifFile)
+            def readers = javax.imageio.ImageIO.getImageReaders(stream)
+            if (!readers.hasNext()) return 0
+            
+            def reader = readers.next()
+            reader.setInput(stream)
+            int numImages = reader.getNumImages(true)
+            int gifWidth = reader.getWidth(0)
+            int gifHeight = reader.getHeight(0)
+            
+            def master = new java.awt.image.BufferedImage(gifWidth, gifHeight, java.awt.image.BufferedImage.TYPE_INT_ARGB)
+            def gMaster = master.createGraphics()
+            gMaster.setComposite(java.awt.AlphaComposite.SrcOver)
+            
+            println "Extracting ${numImages} frames (${gifWidth}x${gifHeight}) from ${gifFile.name}..."
+            
+            for (int i = 0; i < numImages; i++) {
+                def frame = reader.read(i)
+                int left = 0
+                int top = 0
+                try {
+                    def meta = reader.getImageMetadata(i)
+                    def tree = meta.getAsTree("javax_imageio_gif_image_1.0")
+                    for (int j = 0; j < tree.childNodes.length; j++) {
+                        def node = tree.childNodes.item(j)
+                        if (node.nodeName == "ImageDescriptor") {
+                            left = Integer.parseInt(node.attributes.getNamedItem("imageLeftPosition").nodeValue)
+                            top = Integer.parseInt(node.attributes.getNamedItem("imageTopPosition").nodeValue)
+                        }
+                    }
+                } catch (Exception ignored) {}
+                
+                gMaster.drawImage(frame, left, top, null)
+                
+                def cleanOut = new java.awt.image.BufferedImage(gifWidth, gifHeight, java.awt.image.BufferedImage.TYPE_INT_ARGB)
+                def gOut = cleanOut.createGraphics()
+                gOut.drawImage(master, 0, 0, null)
+                gOut.dispose()
+                
+                def indexVal = filenamePattern.contains("%03d") ? i + 1 : i
+                def outFile = new File(targetDir, String.format(filenamePattern, indexVal))
+                javax.imageio.ImageIO.write(cleanOut, "png", outFile)
+            }
+            gMaster.dispose()
+            reader.dispose()
+            stream.close()
+            return numImages
+        }
+        
+        int avatarCount = processGifToPngs(
+            file("gifs/anime-lucky-star.gif"),
+            file("src/main/resources/assets/amberware/images/gifs/avatar"),
+            "image%03d.png"
+        )
+        println "Extracted ${avatarCount} avatar frames!"
+
+        int backCount = processGifToPngs(
+            file("gifs/lucky-star-konata.gif"),
+            file("src/main/resources/assets/amberware/images/gifs/back"),
+            "frame_%02d.png"
+        )
+        println "Extracted ${backCount} background frames!"
+    }
+}

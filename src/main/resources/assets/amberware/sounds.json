@@ -1,0 +1,70 @@
+{
+  "kolokolnia_kill": {
+    "sounds": [
+      "amberware:kolokolnia_kill"
+    ]
+  },
+  "moan1": {
+    "sounds": [
+      "amberware:moan1"
+    ]
+  },
+  "moan2": {
+    "sounds": [
+      "amberware:moan2"
+    ]
+  },
+  "moan3": {
+    "sounds": [
+      "amberware:moan3"
+    ]
+  },
+  "moan4": {
+    "sounds": [
+      "amberware:moan4"
+    ]
+  },
+  "module_disable": {
+    "sounds": [
+      "amberware:module_disable"
+    ]
+  },
+  "module_enable": {
+    "sounds": [
+      "amberware:module_enable"
+    ]
+  },
+  "off": {
+    "sounds": [
+      "amberware:off"
+    ]
+  },
+  "on": {
+    "sounds": [
+      "amberware:on"
+    ]
+  },
+  "crime": {
+    "sounds": [
+      "amberware:crime"
+    ]
+  },
+  "metallic": {
+    "sounds": [
+      "amberware:metallic"
+    ]
+  },
+  "welcome": {
+    "sounds": [
+      "amberware:welcome"
+    ]
+  },
+  "return_by_death": {
+    "sounds": [
+      {
+        "name": "amberware:return_by_death",
+        "stream": true
+      }
+    ]
+  }
+}

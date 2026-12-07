@@ -1,0 +1,45 @@
+package amberware.mixin;
+
+import net.minecraft.client.world.ClientWorld;
+import net.minecraft.entity.Entity;
+import org.spongepowered.asm.mixin.Final;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import amberware.IMinecraft;
+import amberware.events.api.EventManager;
+import amberware.events.impl.EntitySpawnEvent;
+import amberware.events.impl.WorldLoadEvent;
+import amberware.modules.impl.render.Ambience;
+import amberware.util.string.PlayerInteractionHelper;
+
+@Mixin(ClientWorld.class)
+public class ClientWorldMixin implements IMinecraft {
+    @Shadow
+    @Final
+    private ClientWorld.Properties clientWorldProperties;
+
+    @Inject(method = "<init>", at = @At("RETURN"))
+    public void initHook(CallbackInfo info) {
+        EventManager.callEvent(new WorldLoadEvent());
+    }
+
+    @Inject(method = "addEntity", at = @At("HEAD"), cancellable = true)
+    public void addEntityHook(Entity entity, CallbackInfo ci) {
+        if (PlayerInteractionHelper.nullCheck()) return;
+        EntitySpawnEvent event = new EntitySpawnEvent(entity);
+        EventManager.callEvent(event);
+        if (event.isCancelled()) ci.cancel();
+    }
+
+    @Inject(method = "tickTime", at = @At("HEAD"), cancellable = true)
+    private void onTickTime(CallbackInfo ci) {
+        Ambience ambience = Ambience.getInstance();
+        if (ambience != null && ambience.overridesTime()) {
+            this.clientWorldProperties.setTimeOfDay(ambience.getCustomTime());
+            ci.cancel();
+        }
+    }
+}

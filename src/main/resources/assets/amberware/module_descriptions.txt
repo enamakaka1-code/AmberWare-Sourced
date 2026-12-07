@@ -1,0 +1,233 @@
+# Click GUI module descriptions: ModuleName|description (the name must match the module's name).
+# Shown under each module in the click GUI and matched by the search box.
+
+# ── Combat ──
+AimAssist|Smoothly turns your aim toward the nearest player within FOV
+AntiBot|Detects fake players spawned by the server and flags them as bots
+Aura|Attacks nearby targets with configurable rotations, range and crits
+AutoAnchor|Places, charges and detonates respawn anchors on a keybind
+AutoBlock|Raises your offhand shield when a player comes within range
+AutoCrystal|Places and breaks End Crystals at your crosshair automatically
+AutoGApple|Eats golden apples when your health falls below a set value
+AutoGHead|Eats Golden Heads from your hotbar when health gets low
+AutoSoup|Eats mushroom stew from your hotbar when health gets low
+AutoSwap|Swaps your offhand between two chosen items on a keybind
+AutoTotem|Moves a totem to your offhand on low health or nearby danger
+AutoWeapon|Switches to a sword or axe in your hotbar when you attack
+Backtrack|Delays enemy movement packets so you can hit where they were a moment ago
+BlockHit|Blocks with your shield or sword each time you attack
+BowAimbot|Locks your aim onto nearby players while drawing a bow
+BowSpammer|Releases and redraws your bow rapidly for fast arrow spam
+CevBreaker|Places obsidian and an End Crystal above a nearby player's head
+ClickAssist|Randomly adds extra clicks while you hold attack or use
+Clutch|Places a block or water below you when falling from a height
+Criticals|Lands critical hits with packet, jump, blink or timer tricks
+Hitbox|Enlarges other entities' hitboxes so they are easier to hit
+Hitflick|Snaps your view toward the target each time you hit it
+HitSound|Plays a custom sound each time you hit a living entity
+JumpReset|Jumps when you take a hit to reduce knockback
+LeftClicker|Attacks automatically at a set CPS while holding left click
+MaceTarget|Flies above targets with an elytra, then dives for a mace smash
+NoFriendDamage|Prevents you from attacking players on your friend list
+NoInteract|Uses your held item instead of right-clicking blocks or entities
+ProjectileHelper|Aims bows, crossbows and tridents at targets with prediction
+Reach|Increases your attack reach distance up to 6 blocks
+ShiftTap|Briefly taps sneak each time you attack a target
+TapeMouse|Clicks the left or right mouse button automatically at a set interval
+TriggerBot|Attacks automatically when your crosshair is on a target in range
+Velocity|Changes how much knockback you take, with bypass modes for many anti-cheats
+WTap|Resets your sprint on each hit to deal extra knockback
+SuperKnockback|Resets your sprint on each hit so enemies fly further
+MaceBot|Mace fighting for you while you hold its Play Key: wind charge launches and elytra dives into smash hits, only keys and mouse
+PvPBot|Fights for you while you hold its Play Key: aims, strafes, w-taps, crit-jumps and crystals using only your keys and mouse
+TickBase|Runs ticks ahead of time to close the distance and hit enemies first
+
+# ── Movement ──
+AntiVoid|Pulls you back to your last ground spot when falling into void
+AutoHeader|Jumps automatically when moving forward under a low ceiling
+AutoSprint|Sprints automatically when moving forward and not sneaking
+Boost|Pushes you in the direction you look at a set speed
+ElytraMotion|Hovers in place mid-glide when Aura's target is within reach
+ElytraTarget|Extends Aura range and aims ahead of targets while gliding
+Fly|Lets you fly in survival, with modes for many anti-cheats and servers
+InventoryMove|Lets you walk, jump and sprint with inventories and menus open
+Jesus|Speeds you across water and lava, with server-specific modes
+Jetpack|Launches you upward at a set speed while holding jump
+KeepSprint|Keeps you sprinting when you hit something
+LongJump|Jumps much further than normal
+NoSlow|Removes slowdown from using items, sneaking, soul sand, slime, honey, powder snow and currents
+NoWeb|Stops cobwebs from slowing you down
+SlyPort|Teleports you behind or in front of a player you hit
+Speed|Makes you move faster with bunny hops and anti-cheat bypasses
+SpeedTest|Auto-jumps and forces a set forward speed while moving
+Spider|Lets you climb up walls
+Step|Lets you step up blocks
+StopMotion|Freezes your velocity on selected axes while enabled
+Strafe|Lets you change direction freely while moving, even midair
+SuperFireWork|Boosts firework rocket speed during elytra flight, most diagonally
+TargetStrafe|Circles around your target while you fight
+Timer|Slightly boosts horizontal speed while moving by a multiplier
+VClip|Instantly teleports you up or down by a set distance
+WaterSpeed|Swims faster, with extra speed while under ice
+HighJump|Lets you jump higher
+Sprint|Sprints for you automatically, even sideways or with silent rotations
+NoPush|Stops entities, blocks, liquids and fishing rods from pushing you
+
+# ── Player ──
+AntiAFK|Turns your view 15 degrees every 5 seconds to avoid AFK kicks
+AntiPush|Stops pushing from water, blocks, entities, powder snow or berries
+AutoArmour|Shift-clicks armor pieces from your inventory into armor slots
+AutoEat|Eats hotbar food once hunger falls to a configurable level
+AutoJump|Jumps continuously whenever you are standing on the ground
+AutoPilot|Aims you at nearby dropped spawners, heads, god apples and eggs
+AutoPlace|Not implemented yet: has placement settings but no logic
+AutoPotion|Throws selected splash potions at your feet when effects run out
+AutoRespawn|Respawns you instantly and closes the death screen
+AutoTool|Swaps to the fastest hotbar tool while mining, then swaps back
+BedAura|Automatically mines any bed within the set range
+BridgeAssist|Presses sneak when standing over air to stop falling off edges
+ChestAura|Opens chests and ender chests within range, each only once
+ChestStealer|Loots opened containers: all items, a whitelist, or FunTime mode
+FallSpeed|Multiplies your downward speed while falling by a set factor
+FastBreak|Removes the short cooldown between breaking blocks
+FastPlace|Removes the right-click delay when placing blocks or using items
+FreeCam|Detaches the camera so you can fly around while your body stays
+FreeLook|Hold a key to look around in third person without turning
+HotKeyArmour|Selects a helmet or chestplate in your hotbar on keypress
+HotKeyBlocks|Selects the first block, planks or stone in your hotbar on keypress
+HotKeyHealing|Selects an apple, stew or potion from your hotbar on keypress
+HotKeyLadders|Selects ladders or scaffolding in your hotbar on keypress
+HotKeyPearl|Selects the ender pearl in your hotbar on keypress
+HotKeyWeapon|Selects a sword or axe in your hotbar on keypress
+ItemScroller|Shift-hover with click or drop key to move or throw items quickly
+NameProtect|Replaces your nickname, and optionally friends', with a fake name
+NoDelay|Removes jump, right-click and mining cooldowns you select
+NoEntityTrace|Lets you target blocks through entities, optionally not with a sword
+NoFallDamage|Stops your fall velocity high above ground to avoid fall damage
+Parkour|Jumps automatically when walking forward off a block edge
+Region Exploit|Second client claims a region at your position and adds you
+RightClicker|Repeats right-click at a set CPS while the use key is held
+SafeWalk|Keeps you from walking off block edges as if you were sneaking
+WaterBucket|Uses a hotbar water bucket downward when landing from a high fall
+
+# ── Render ──
+Ambience|Sets a fixed client-side time of day, ignoring server time
+AntiShuffle|Stops chat text from appearing shuffled or obfuscated
+Arrows|Shows arrows around the crosshair pointing to nearby players
+AuctionHelper|Highlights the three cheapest auction listings in green to red
+BedESP|Draws boxes around nearby beds with optional tracer lines
+BlockESP|Highlights chosen block types nearby, with optional chat alerts
+BlockOverlay|Custom glowing edges, animated fill, corner brackets or a breaking meter on the block you look at
+Breadcrumbs|Leaves a colored line trail along the path you walked
+BreakIndicators|Shows blocks being mined as a rising fill that turns red, with the miner's name and percentage
+CameraSettings|Adjusts third-person distance, block clipping and zoom key
+Capes|Animated custom capes with cloth physics, 20 designs, palettes, emblems and trails
+Chams|Makes players or entities visible through walls
+ChestESP|Highlights chests, ender chests, barrels and shulkers nearby
+ChinaHat|Glowing hats on players: cone, pagoda, wizard or sombrero
+Chunk Animator|Plays an animation when new chunks load in
+ClickGUI|Turn on for the new Meteor-style menu with floating, draggable glass panels; off brings back the classic window
+CursorTrail|Draws a fading trail behind the mouse cursor in menus
+CustomFOV|Sets your field of view to a fixed custom value
+EnhancedESP|Shows 2D boxes, health bars and name tags over other players
+EntityESP|Draws colored boxes around hostile mobs and optionally animals
+Esp|Shows player boxes, armor, held items, names and dropped items
+FullBright|Maxes out brightness so dark areas are fully lit
+GlassHands|Renders your hands and held items with a blurred glass effect
+HitEffect|Sends a colored wave across blocks around entities you hit
+Hud|Shows HUD elements like watermark, keybinds, potions and info
+ItemPhysic|Makes dropped items lie flat on the ground and spin in the air
+JumpCircle|Spawns an expanding gradient circle on the ground when you jump
+Leafhat|Renders a leaf hat cosmetic on your head
+MusicGUI|Shows a now-playing widget with cover art and track progress
+Nametags|Shows larger player name tags with health and distance
+NoHurtCam|Removes the camera shake when you take damage
+NoRender|Hides chosen overlays like fire, darkness, nausea and bossbar
+Particles|Spawns shaped particles on hits, totem pops, walking and shots
+PlayerESP|Highlights other players with boxes, friends in their own color
+Projectiles|Shows the flight path and landing spot of thrown items
+Radar|Shows a minimap-style radar of nearby players
+SeeInvisible|Shows invisible players as see-through models with set opacity
+SwingAnimation|Replaces the hand swing with custom styles, strength and speed
+Sus Chunks|Finds bases by their storage (shulkers, double chests, stashes), outlines the containers and merges nearby chunks into one base
+TargetEsp|Ghosts, rings, reticles or a light tether around the entity you are fighting
+TargetHUD|Shows a panel with your target's info and head model
+Tooltips|Shulker box previews in a styled grid or list, plus food hunger, saturation and effects in item tooltips
+Tracers|Draws lines from your crosshair to nearby players or entities
+Trajectories|Shows the predicted arc of items you are about to throw
+ViewModel|Shifts the on-screen position of your main hand and off hand
+WorldParticles|Fills the air around you with floating shaped particles
+
+# ── Misc ──
+Auto Buy|Scans the auction and buys cheap items, with checker/buyer sync
+Auto Parser|Checks auction prices and sets Auto Buy limits at a discount
+AutoDuel|Sends duel requests to all online players and picks the chosen kit
+AutoGG|Sends a chat message when a target you attacked dies
+AutoLeave|Leaves to hub or main menu when a non-friend player gets close
+AutoTpAccept|Accepts incoming teleport requests, optionally only from friends
+Item Parser|Exports container item names, lore and data to a text file
+ClickFriend|Adds or removes the player you aim at as a friend on a keybind
+ClickPearl|Throws an ender pearl from hotbar or inventory on a keybind
+ClientSounds|Plays a sound when you toggle other modules on or off
+CustomTitle|Sets the game window title to your own custom text
+ElytraHelper|Swaps elytra and chestplate and uses fireworks on keybinds
+Scaffold|Places blocks under your feet using blocks from your hotbar
+Server Assist|Uses special server items via keybinds and shows their range
+ServerRPSpoof|Fakes accepting server resource packs without downloading them
+Spammer|Sends a custom chat message repeatedly at a set interval
+Spin|Continuously rotates your view at an adjustable speed
+WindJump|Throws a wind charge straight down on a keybind to launch you
+XRay|Makes diamond ore and ancient debris visible through blocks
+
+# Stubs: registered modules with no working logic yet.
+BedwarsOverlay|Not implemented yet: BedWars match overlay with player stats
+Blink|Not implemented yet: would hold back movement packets
+BridgeInfo|Not implemented yet: info overlay for the Bridge minigame
+ChatLogger|Not implemented yet: would save chat messages to a file
+Disabler|Not implemented yet: anti-cheat check disabler
+DuelsStats|Not implemented yet: opponent stats in Duels matches
+FakeChat|Not implemented yet: local fake chat messages
+FakeLag|Not implemented yet: simulated network lag spikes
+FPSSpoofer|Not implemented yet: fake FPS value on the F3 screen
+MiddleClick|Not implemented yet: middle-click friend or pearl actions
+MurderMystery|Not implemented yet: murderer and detective reveal
+SpectatorDetector|Not implemented yet: spectator warning
+SumoFences|Not implemented yet: virtual fences around Sumo arenas
+
+# ── Events ──
+Admin Event|Spinning, floating flag with event music and random YES! stickers
+
+# ── Visuals (adapted from Nightix, MIT) ──
+ChinaHat|Puts a glowing cone hat on you, your friends or everyone
+ColorGrade|Cinematic colour grading with 14 looks, split toning, film grain and vignette, hands untouched
+Companion|A penguin, slime or ghost pet follows you with accessories, a name tag and emotes
+CrossHair|Custom crosshairs with hit flashes, scopes and brackets, or your own pixel drawing
+DamageNumbers|Floating damage numbers that pop, float or arc off hit entities, with crits, heals and combos
+DeathMarker|Skull, light pillar or tombstone where players died, with name, time and distance
+Diarrhea|Your player can't hold it in: brown stuff pushes out, piles up and sprays like a fountain in fights
+DropBeacons|Pillars of light over valuable dropped items, coloured by rarity or type, with name labels
+FireFlies|Glowing fireflies, rising wisps, embers or a swarm drift around you
+FogBlur|Distance haze, depth-of-field focus or tilt-shift blur with plain, tinted, frost or dream looks
+Footsteps|Glowing footprints, rune circles or embers appear where players walk
+GlassBlock|Turns the block you look at into frosted, crystal, liquid or icy glass with a glowing rim
+GlowCubes|Glowing cubes and gems bounce, float or rain around you and shatter on the ground
+Halo|Floating halo, thorn crown, star crown or horns above players' heads
+HealthAlert|Vignette, glowing frame or heart monitor warning that beats faster as your health drops
+HitMarker|Crosshair hit marker with crit colour, a spinning kill marker and optional sounds
+JumpCube|Glowing shapes around you flip-hop when you jump, scattered, in a ring or as a ripple
+KillEffect|Beams, rising souls, lightning strikes or shattering shards where your kills die
+LandingImpact|Shockwaves, cracks and block-coloured debris when players land from a fall
+Orbiters|Glowing orbs, stars or gems orbit you and others on tilted rings with tails
+ProjectileTrails|Glowing ribbon, helix or comet trails behind arrows, pearls, tridents and potions
+ScanWorld|Scanner waves across the world in sonar, hex, contour, grid or scanline looks, on many triggers
+ShaderESP|Glowing shader halo, patterned fill and rim around entities, coloured by theme, type or health
+ShaderSky|Replaces the sky with ten animated shader skies, from aurora to synthwave, that follow your theme
+SoulAura|Swirling energy aura around players that flares in combat and at low health
+SpeedLines|Anime speed lines stream in from the screen edges when you sprint, glide or fall fast
+TargetEsp|Animated ghosts, rings or images around the entity you are fighting
+TotemGhost|A glowing ghost, echoes or shattering body rises when a totem pops, with a pop counter
+Trails|Ribbons, comets, dash cubes or falling pixels stream behind moving players
+Wings|Animated angel, demon, butterfly or energy wings on players' backs
+WorldLyrics|Lyrics of the song you play, popping up word by word around you in the world
+WorldGrid|Glowing lattice, floor, hex or dot grid over the world with travelling pulses
+StunSlam|Axe hit then mace smash, so a shield can't block your slam
