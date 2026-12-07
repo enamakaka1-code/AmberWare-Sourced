@@ -2,8 +2,6 @@
 
 Fabric client for Minecraft 1.21.11.
 
-Started as a way to test my own anticheat. Then the render tab happened and now it's 180 modules.
-
 ## What's in it
 
 | Tab | Modules | Some of them |
@@ -15,9 +13,7 @@ Started as a way to test my own anticheat. Then the render tab happened and now 
 | Player | 3 | FreeCam, HotKeyPearl, HotKeyHealing |
 | Misc | 3 | Scaffold, XRay, FakeLag |
 
-The HvH tab is split into sections (Combat, Crystal, Movement, Player, Misc), because 67 modules in one list is a crime.
-
-Stuff that isn't a module: alt manager with Microsoft login, skin changer, music player with lyrics, configs, and a custom main menu and loading screen.
+Most of it doesnt bypass try if you wish most crystal modules do tho im not 100% sure bout autototem tho suschunks is also lwky broken i never really planned on making this public so i didnt really work on it that much
 
 ## Build
 
@@ -35,7 +31,7 @@ Right Shift opens the ClickGUI.
 
 ## Heads up
 
-This is for anticheat testing and for servers that allow hacked clients. Use it anywhere else and you'll get banned. That one's on you.
+This is for "anticheat testing" 🥀🥀 and for servers that allow hacked clients.
 
 ## License
 
